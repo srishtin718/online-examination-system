@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    text-align: center;
+}
+
+h1 {
+    background: #243b55;
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    margin: 30px auto;
+    width: 80%;
+    border-radius: 10px;
+}
+
+input {
+    padding: 10px;
+    margin: 8px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 15px;
+    background: #243b55;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
